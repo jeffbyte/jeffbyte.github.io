@@ -1,0 +1,5 @@
+# Keep private files out of the public repository
+.env
+*.local
+Thumbs.db
+.DS_Store

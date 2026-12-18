@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Only files from this site may run or load. Pictures must be saved in the images folder;
+       pictures linked from other sites will not show. If you later add web fonts, analytics or
+       embeds, they must be allowed here first. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131412" media="(prefers-color-scheme: dark)">
+
+  <!-- Search engines and link previews (LinkedIn, Slack, texts) read these lines and nothing else. -->
+  <title>Jeff Bytes - Software Engineer</title>
+  <meta name="description" content="Projects and writing by Jeff Bytes, software engineer.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jeff Bytes - Software Engineer">
+  <meta property="og:description" content="Projects and writing by Jeff Bytes, software engineer.">
+  <meta property="og:url" content="https://www.jeffbytes.com/">
+  <link rel="canonical" href="https://www.jeffbytes.com/">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" id="brand"></a>
+      <nav aria-label="Main">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/projects" data-nav="projects">Projects</a>
+        <a href="#/blog" data-nav="blog">Blog</a>
+        <a href="#/reviews" data-nav="reviews" hidden>Reviews</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript>
+      <div class="page-head">
+        <h1>Jeff Bytes</h1>
+        <p>This site needs JavaScript turned on to show its projects and blog posts.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span id="footer-name"></span>
+      <span id="footer-links" class="links"></span>
+    </div>
+  </footer>
+
+  <!-- Your content lives in these three files -->
+  <script src="content/site.js"></script>
+  <script src="content/projects.js"></script>
+  <script src="content/posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
