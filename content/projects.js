@@ -33,7 +33,7 @@ A website of 12 building-material calculators: concrete, gravel, mulch, topsoil,
 
 # How it works
 
-- A small Node.js script generates the whole site: 243 pages, one per calculator plus one for each common project size, such as "How much concrete do I need for a 10x10 slab?".
+- A small Node.js script generates the whole site: 87 pages, one per calculator plus one for each common project size, such as "How much concrete do I need for a 10x10 slab?".
 - Every formula lives in one file that both the build script and the browser read, so the numbers on the page always match the live calculator.
 - There is no server, database or framework. The result is plain HTML, CSS and JavaScript, so it loads fast and costs nothing to host.
 
